@@ -1,4 +1,4 @@
-# 🎓 EventHub — College Event Management System
+# 🎓 EventHub — College Event Management System  - developed by me
 
 A full-stack web application for managing college events, built with the **MERN Stack** (MongoDB, Express.js, React.js, Node.js).
 
